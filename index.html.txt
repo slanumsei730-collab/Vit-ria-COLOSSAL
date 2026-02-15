@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Vitória é o Pai do Bahia</title>
+</head><style>
+  body {background-color:red;}
+</style>
+<body>
+
+  <h1>Vitória é o Pai do Bahia</h1>
+  
+  <p>Os motivos do Vitória ser melhor que o Jahia</p>
+  
+  <h2>Motivo 1</h2>
+  <p>O Vitória tem um mascote que vai pros jogos tadafilado 😊</p>
+
+  <h2>motivo 2</h2>
+  O COLOSSAL chamado Vitória tem estadio proprio
+
+<h3>pare de torcer pro Bahia ainda hoje</h3>
+
+  </button> <a href="https://preview.redd.it/qual-o-v%C3%ADdeo-original-sem-o-macaco-dando-dedo-v0-limlga8j4v0e1.jpeg?width=232&format=pjpg&auto=webp&s=1755a8d76c34b6375134ba2ef2c28be42ef4aa1e">Ir para a imagem</a>
+
+</body>
+</html>
